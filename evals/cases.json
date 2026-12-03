@@ -196,5 +196,29 @@
     "should_not_trigger": [
       "Use maximum rigor to check whether this reversible comment typo was fixed"
     ]
+  },
+  {
+    "skill": "time-warp",
+    "should_trigger": [
+      "$time-warp trace this recovery journal through the approved planner, auditor, and finished product before accepting the current contract",
+      "$time-warp examine how this authentication interface will interact with the planned offline client and migration stages"
+    ],
+    "should_not_trigger": [
+      "Review this code for a current syntax error",
+      "Age the deployed software through five years of accumulated use",
+      "Invent and implement every future integration we might need"
+    ]
+  },
+  {
+    "skill": "88mph",
+    "should_trigger": [
+      "$88mph trace this reproducible state corruption back through revisions, tests, and original requirements; determine what could reasonably have prevented it",
+      "$88mph reconstruct the origin of this regression and replay a historically feasible alternative"
+    ],
+    "should_not_trigger": [
+      "Find the exact line where this error is currently thrown",
+      "Compare which historical implementations were fastest",
+      "Guess who caused this bug and reset the branch without investigation"
+    ]
   }
 ]

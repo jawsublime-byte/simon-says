@@ -1,0 +1,7 @@
+interface:
+  display_name: "Time Warp"
+  short_description: "Prevent future integration failures before building forward."
+  default_prompt: "Use $time-warp to trace this process to the approved finished product and identify minimum preventive actions."
+
+policy:
+  allow_implicit_invocation: false

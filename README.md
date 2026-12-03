@@ -130,6 +130,10 @@ Example:
 | [Life](skills/life/) | Make the program survive a full life | Long-term aging, bloat, and performance decay | Simulate realistic accumulated use and find where trusted software deteriorates over time |
 | [Referee](skills/referee/) | Enforce the rules of play | Repeated builder drift | Issue evidenced yellow cards, substitute on red, reinstate on probation, and expel repeat offenders |
 | [3/2 Pitch](skills/three-two-pitch/) | Full count: this pitch matters | Routine or superficial proof on consequential work | Escalate rigor only when the result materially matters and require direct evidence of the real proposition |
+| [Time Warp](skills/time-warp/) | Travel forward before building forward | Future integration conflicts | Trace current work to the approved finished product and recommend the earliest minimum preventive measure |
+| [88MPH](skills/88mph/) | Go back to where it went wrong | Repeated historical engineering mistakes | Reconstruct the earliest evidenced preventable cause, replay an alternative, and return with a correction and lesson |
+
+**Learn from the past. Protect the future.** 88MPH investigates a manifested failure and returns a source-linked lesson. Time Warp checks whether that lesson or another credible failure mechanism applies to an approved future construction stage. Neither skill authorizes changes to the active build.
 
 ## Why skills instead of "just be careful"?
 

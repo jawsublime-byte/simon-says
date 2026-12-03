@@ -51,6 +51,8 @@ Read the task and select exactly one leading skill:
 - required missing-piece discovery before integration or testing: perfection
 - realistic long-term software aging and accumulation testing: life
 - repeated builder-drift cards, substitution, probation, and expulsion: referee
+- forward tracing of current construction through approved future integration stages: time-warp
+- historical causal origin of a manifested failure and a feasible preventive alternative: 88mph
 
 Output:
 

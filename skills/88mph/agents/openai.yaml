@@ -1,0 +1,7 @@
+interface:
+  display_name: "88MPH"
+  short_description: "Trace a failure back to its earliest preventable cause."
+  default_prompt: "Use $88mph to reconstruct this failure's historical cause, replay a feasible alternative, and derive a preventive lesson."
+
+policy:
+  allow_implicit_invocation: false
